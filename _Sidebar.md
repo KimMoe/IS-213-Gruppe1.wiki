@@ -1,6 +1,6 @@
 **Pages:**
 
-* [Front Page](Wiki-Front-Page)
+* [Front Page](Home)
 
 * [Background](Background)
 
