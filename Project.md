@@ -8,3 +8,5 @@ Write more about the project...
 * [Dependencies](Dependencies)
 
 * [Versions](Versions)
+
+* [Contributors](Contributors)
