@@ -10,6 +10,8 @@
      
     * [Dependencies](Dependencies)
 
+    * [Contributors](Contributors)
+
 * [Licensing](Licensing)
 
     * [MIT License](MIT)
