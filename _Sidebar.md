@@ -7,3 +7,5 @@
 * [Project](Project)
      
     * [Dependencies](Dependencies)
+
+* [Licensing](Licensing)
