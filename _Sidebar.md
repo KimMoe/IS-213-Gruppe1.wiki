@@ -1,3 +1,7 @@
-**Pages: **
+**Pages:**
 
-* [Background](_Background)
+* [Front Page](Wiki Front Page)
+
+* [Background](Background)
+
+* [Project](Project)
