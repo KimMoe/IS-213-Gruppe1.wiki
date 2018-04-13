@@ -1,8 +1,6 @@
 ## Licensing
 
-Write about MIT license.
-
-MIT lisence:
+### MIT lisence:
 
 Copyright 2018, IS-213 Group 1
 
