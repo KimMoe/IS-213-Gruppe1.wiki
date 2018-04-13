@@ -11,3 +11,5 @@
     * [Dependencies](Dependencies)
 
 * [Licensing](Licensing)
+
+    * [MIT](MIT licence)
