@@ -12,4 +12,4 @@
 
 * [Licensing](Licensing)
 
-    * [MIT Licence](MIT)
+    * [MIT License](MIT)
