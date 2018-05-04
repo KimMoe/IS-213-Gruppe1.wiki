@@ -1,4 +1,11 @@
 ## Versions
 
-
-Write about: change log / version information.
+Changelog:
+03.05.2018 (03.May).
+* Added graphics interface for live view of neural network.
+  * Added NnView class
+  * Added Rendering2 class
+* Removed file saving and loading, by using variables instead of a file.
+* Set number of hidden nodes from 10 to 5.
+* Re-added set 0, when number is below 0.
+* Added more usage of isNN boolean variable.
