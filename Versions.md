@@ -8,7 +8,10 @@
 
 ## Versions May
 
-#### Changelog - 04.05.2018 (04.May): 
+#### Changelog - 04.05.2018 (04.May) 1.2.2:
+* Smaller changes.
+
+#### Changelog - 04.05.2018 (04.May) - 1.2.1: 
 * Updated graphics interface for live nn view.
 * Updated closing operation.
 * Added save function for neural networks.
@@ -16,8 +19,7 @@
 * Changed how ESC works.
 * Changed how SPACE works.
 
-
-#### Changelog - 03.05.2018 (03.May):
+#### Changelog - 03.05.2018 (03.May) - 1.2.0:
 * Added graphics interface for live view of neural network.
   - Added NnView class
   - Added Rendering2 class
