@@ -8,6 +8,11 @@
 
 ## Versions May
 
+#### Changelog - 05.05.2018 (05.May) 2.0.0:
+* Rewritten some parts of the code.
+   * New live view
+   * Rewritten pong, ball, rendering, paddle, nn, rendering2.
+
 #### Changelog - 04.05.2018 (04.May) 1.2.2:
 * Smaller changes.
 
