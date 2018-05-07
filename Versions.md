@@ -1,6 +1,10 @@
 ## Versions May
 
-#### Changelog - 07.05.2018 (07.May) 2.1.0;
+#### Changelog - 07.05.2018 (08.May) 2.1.1:
+* Changed live view to include information about bot, NN, live view, and load from file.
+   * Shows if the selected items, are true or false.
+
+#### Changelog - 07.05.2018 (07.May) 2.1.0:
 * Changed the menu.
    * Changed buttons from shift and ctrl to 1-4.
    * Disabled/Enabled live view.
