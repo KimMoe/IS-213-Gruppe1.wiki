@@ -1,12 +1,12 @@
-## Versions Januray
-
-## Versions February
-
-## Versions Marsh
-
-## Versions April
-
 ## Versions May
+
+#### Changelog - 07.05.2018 (07.May) 2.1.0;
+* Changed the menu.
+   * Changed buttons from shift and ctrl to 1-4.
+   * Disabled/Enabled live view.
+   * Disabled/Enabled file loading.
+* Added functionality for file loading _(needs more work_).
+* Added data.txt with 3000 lines of pong plays.
 
 #### Changelog - 05.05.2018 (05.May) 2.0.0:
 * Rewritten some parts of the code.
@@ -32,3 +32,11 @@
 * Set number of hidden nodes from 10 to 5.
 * Re-added set 0, when number is below 0.
 * Added more usage of isNN boolean variable.
+
+## Versions April
+
+## Versions Marsh
+
+## Versions February
+
+## Versions Januray
