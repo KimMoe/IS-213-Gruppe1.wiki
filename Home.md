@@ -1,4 +1,5 @@
 ![logo](https://course.keep.edu.hk/images/recommendation/sc-page-logo-neuralnetwork-pagethumb.jpg)
+![uia](http://mindandculture.org/wordpress6/wp-content/uploads/2017/06/agder.png)
 
 # IS-213 Group 1 Pong with neural network Wiki
 
