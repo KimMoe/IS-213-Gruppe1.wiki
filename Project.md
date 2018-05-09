@@ -10,3 +10,5 @@ Write more about the project...
 * [Versions](Versions)
 
 * [Contributors](Contributors)
+
+* [Architecture](Architecture)
