@@ -13,4 +13,5 @@ The project aimed at creating a game of pong, with neural network implementation
 
 ![uia](http://mindandculture.org/wordpress6/wp-content/uploads/2017/06/agder.png)
 ![open source](http://www.redhat-techworld.com/wp-content/uploads/2017/12/opensource-wide_spaced.png)
+
 ![Neuroph](http://neuroph.sourceforge.net/images/logo.jpg)
