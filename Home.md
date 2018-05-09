@@ -16,7 +16,7 @@ The project aimed at creating a game of pong, with neural network implementation
 
 ### Information
 
-For more information regarding the project, check out the sideline, over there->.
+For more information regarding the project, check out the sideline, over on that side->.
 
 ![Neuroph](http://neuroph.sourceforge.net/images/logo.jpg)
 ![uia](http://mindandculture.org/wordpress6/wp-content/uploads/2017/06/agder.png)
