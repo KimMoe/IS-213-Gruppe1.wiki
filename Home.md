@@ -4,19 +4,25 @@
 
 ### Welcome:
 
-Welcome to Group 1's wiki page!
+Welcome to Group 1's Open Source wikipage!
+
+The wiki contains all manner of information about the project.
+
+If you are wondering about something look it up in the wiki! Or if you can't find what you're looking for, contact Tønnes T.P. Røren at [tonnes.roren@gmail.com](tonnes.roren@gmail.com) or leave a issue at the github repository.
 
 ### Want to help?
 
-Read the code of conduct, and contact Tønnes T.P. Røren at: tonnes.roren@gmail.com, for more information.
+Read the code of conduct, and contact Tønnes T.P. Røren at: tonnes.roren@gmail.com, if you are interested or want more information.
 
 ### Project:
 
-The project aimed at creating a game of pong, with neural network implementation. The neural network was to play and get better at pong.
+The poject is a neural network (Neuroph) implemented in a game of pong. The whole project is developed in Java 8, with the use of Neuroph 2.94 library, and all it's dependencies.
 
-### Information
+<br>
+<br>
+<br>
 
-For more information regarding the project, check out the sideline, over on that side->.
+The project was developed for IS-213 (UiA Subject), Open Source Software.
 
 ![Neuroph](http://neuroph.sourceforge.net/images/logo.jpg)
 ![uia](http://mindandculture.org/wordpress6/wp-content/uploads/2017/06/agder.png)
