@@ -4,9 +4,7 @@
 
 ### Welcome:
 
-Welcome to Group 1's Open Source wikipage!
-
-The wiki contains all manner of information about the project.
+Welcome to Group 1's Open Source wikipage! The wiki contains all manner of information about the project.
 
 If you are wondering about something look it up in the wiki! Or if you can't find what you're looking for, contact Tønnes T.P. Røren at [tonnes.roren@gmail.com](tonnes.roren@gmail.com) or leave a issue at the github repository.
 
