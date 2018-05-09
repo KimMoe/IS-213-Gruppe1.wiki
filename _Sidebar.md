@@ -12,6 +12,8 @@
 
     * [Contributors](Contributors)
 
+    * [Architecture](Architecture)
+
 * [Licensing](Licensing)
 
     * [MIT License](MIT)
