@@ -1,6 +1,4 @@
-![Neuroph](http://neuroph.sourceforge.net/images/logo.jpg)
-![uia](http://mindandculture.org/wordpress6/wp-content/uploads/2017/06/agder.png)
-![open source](https://botw-pd.s3.amazonaws.com/styles/logo-thumbnail/s3/042012/opensource_logo.ai-converted.png?itok=NEWDaMfX)
+![logo](https://course.keep.edu.hk/images/recommendation/sc-page-logo-neuralnetwork-pagethumb.jpg)
 
 # IS-213 - Pong with neural network - Wiki
 
@@ -19,3 +17,7 @@ The project aimed at creating a game of pong, with neural network implementation
 ### Information
 
 For more information regarding the project, check out the sideline, over there->.
+
+![Neuroph](http://neuroph.sourceforge.net/images/logo.jpg)
+![uia](http://mindandculture.org/wordpress6/wp-content/uploads/2017/06/agder.png)
+![open source](https://botw-pd.s3.amazonaws.com/styles/logo-thumbnail/s3/042012/opensource_logo.ai-converted.png?itok=NEWDaMfX)
