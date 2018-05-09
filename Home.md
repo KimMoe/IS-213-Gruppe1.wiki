@@ -8,6 +8,9 @@
 
 Welcome to Group 1's wiki page!
 
+### Want to help?
+
+Read the code of conduct, and contact Tønnes T.P. Røren at: tonnes.roren@gmail.com, for more information.
 
 ### Project:
 
