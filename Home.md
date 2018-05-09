@@ -9,4 +9,8 @@ Welcome to Group 1's wiki page!
 
 ### Project:
 
-Our project aims to create a neural network that has the ability to play a simple game of Pong.
+The project aimed at creating a game of pong, with neural network implementation. The neural network was to play and get better at pong.
+
+![uia](http://mindandculture.org/wordpress6/wp-content/uploads/2017/06/agder.png)
+![open source](http://www.redhat-techworld.com/wp-content/uploads/2017/12/opensource-wide_spaced.png)
+![Neuroph](http://neuroph.sourceforge.net/images/logo.jpg)
