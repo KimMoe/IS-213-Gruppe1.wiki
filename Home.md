@@ -2,7 +2,7 @@
 ![uia](http://mindandculture.org/wordpress6/wp-content/uploads/2017/06/agder.png)
 ![open source](https://botw-pd.s3.amazonaws.com/styles/logo-thumbnail/s3/042012/opensource_logo.ai-converted.png?itok=NEWDaMfX)
 
-# IS-213 Group 1 Pong with neural network Wiki
+# IS-213 - Pong with neural network - Wiki
 
 ### Welcome:
 
