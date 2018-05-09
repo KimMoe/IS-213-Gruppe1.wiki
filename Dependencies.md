@@ -4,7 +4,7 @@ What dependencies/libraries/etc. did we use?
 
 ### 3rd Party:
 
-Neuroph - [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0.html)
+Neuroph 2.94 - [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0.html)
 
 Neuroph also uses: 
 
