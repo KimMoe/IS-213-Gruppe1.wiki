@@ -8,7 +8,7 @@ Write more about the project...
 
 * [Architecture](Architecture)
 
-* [Deployment](Server_Deployment)
+* [Deployment](Server-Deployment)
 
 * [Dependencies](Dependencies)
 
