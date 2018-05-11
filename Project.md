@@ -2,8 +2,13 @@
 
 Write more about the project...
 
-
 ### Links:
+
+* [Software Description](LINK HERE)
+
+* [Architecture](Architecture)
+
+* [Deployment](Server_deployment)
 
 * [Dependencies](Dependencies)
 
@@ -11,4 +16,3 @@ Write more about the project...
 
 * [Contributors](Contributors)
 
-* [Architecture](Architecture)
