@@ -6,13 +6,17 @@
 
 * [Project](Project)
 
+    * [Architecture](Architecture)
+
     * [Versions](Versions)
+
+    * [Server Deployment](Server-Deployment)
      
     * [Dependencies](Dependencies)
 
     * [Contributors](Contributors)
 
-    * [Architecture](Architecture)
+* [Other information](Other-Information)
 
 * [Licensing](Licensing)
 
