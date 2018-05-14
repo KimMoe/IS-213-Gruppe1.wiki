@@ -6,9 +6,13 @@
 
 * [Project](Project)
 
+    * [Software Description](Software-Description)
+
     * [Architecture](Architecture)
 
     * [Versions](Versions)
+    
+    * [Tests](Tests)
 
     * [Server Deployment](Server-Deployment)
      
