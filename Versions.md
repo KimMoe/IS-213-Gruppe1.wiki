@@ -37,6 +37,9 @@
 * Re-added set 0, when number is below 0.
 * Added more usage of isNN boolean variable.
 
+#### Changelog earlier than 03.05.2018
+* We did not write changelog before this date. What was done earlier was to make the game Pong, and started creating the neural network. 
+
 ## Versions April
 
 ## Versions March
