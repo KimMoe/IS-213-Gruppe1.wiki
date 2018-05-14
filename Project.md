@@ -7,6 +7,7 @@ The project involves making a functioning neural network that is able to play po
 ### Links:
 
 * [Software Description](Software-Description)
+is a description on the different parts of the software and how it is intended to work.
 
 * [Architecture](Architecture) 
 shows a description and representation of a system that has been used to create this project.
