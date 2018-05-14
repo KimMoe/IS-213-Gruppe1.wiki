@@ -1,6 +1,7 @@
 ## Project
 
-Write more about the project...
+This is a project from the class IS-213 Open Source at University of Agder.
+The project involves making a functioning neural network using tools from open source projects.
 
 ### Links:
 
