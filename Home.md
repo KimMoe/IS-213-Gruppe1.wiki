@@ -18,10 +18,9 @@ The poject is a neural network (Neuroph) implemented in a game of pong. The whol
 
 Read more [here](Project).
 
-### Couldn't find what you where looking for?
+### Can't find what you were looking for?
 
-If you can't find what you're looking for, contact Tønnes T.P. Røren at [tonnes.roren@gmail.com](tonnes.roren@gmail.com) or create an issue at the git-hub repository. 
-
+Contact Tønnes Røren at [tonnes.roren@gmail.com](tonnes.roren@gmail.com) or create an issue at the git-hub repository. 
 
 <br>
 <br>
