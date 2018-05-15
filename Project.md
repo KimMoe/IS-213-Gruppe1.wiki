@@ -12,14 +12,17 @@ is a description on the different parts of the software and how it is intended t
 * [Architecture](Architecture) 
 shows a description and representation of a system that has been used to create this project.
 
-* [Deployment](Server-Deployment)
-describe how and where it is deployed for testing and use.
+* [Versions](Versions)
+contains the version and changelog for the projekt.
+
+* [Tests](Tests)
+gives information about testing.
+
+* [Server Deployment](Server-Deployment)
+describe how we should have had server deployment for testing and use.
 
 * [Dependencies](Dependencies)
 describe what dependencies and libraries were used in the projekt. It also contains descriptions and links on where to find them and links to find them.
-
-* [Versions](Versions)
-contains the version and changelog for the projekt.
 
 * [Contributors](Contributors)
 contains a list of who as contributed to the project.
